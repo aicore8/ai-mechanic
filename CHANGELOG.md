@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/aicore8/ai-mechanic/compare/v0.3.1...v0.3.2) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([4ded977](https://github.com/aicore8/ai-mechanic/commit/4ded9775232b4ecd744a0e208ba43d6d13f29e80))
+
 ## [0.3.1](https://github.com/aicore8/ai-mechanic/compare/v0.3.0...v0.3.1) (2026-11-18)
 
 
